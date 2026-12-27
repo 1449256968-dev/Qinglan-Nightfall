@@ -1,21 +1,20 @@
-# 青岚大学·长夜复电 · v0.9.57
+# 青岚大学·长夜复电
 
-校园停电了。和其他幸存者一起修好 6 台发电机，等救援抵达，再到撤离点累计坚守 30 秒。
+校园停电后，操控林澄和其他幸存者一起修复 6 台发电机。救援抵达后，在撤离点累计坚守 30 秒。
 
-**无观察者版** · 只操控林澄 · 第一 / 第三人称切换 · 简单 / 普通 / 困难
+**无观察者版**　·　第一 / 第三人称　·　简单、普通、困难　·　简体中文 / English / 日本語
 
-主菜单和暂停菜单支持简体中文、English、日本語。
+## [进入游戏下载页 →](https://github.com/1449256968-dev/Qinglan-Nightfall/releases)
 
-| 平台 | 下载 | 如何启动 |
+| 平台 | 选哪个文件 | 怎么玩 |
 | --- | --- | --- |
-| Windows 64 位 | [下载完整游戏 ZIP](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.57/Qinglan-Nightfall-v0.9.57-NoObserver-Windows-x64.zip) · 1.58 GB | 全部解压，打开「长夜复电」文件夹，运行「青岚大学·长夜复电.exe」。请保留同目录所有文件。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.57/Qinglan-Nightfall-v0.9.57-NoObserver-Android-arm64.apk) · 1.49 GB | 手机直装测试包，未做真机验证。 |
+| Windows 64 位 | Windows-x64.zip | 全部解压，打开「长夜复电」文件夹，运行「青岚大学·长夜复电.exe」。请保留同一目录下的运行文件。 |
+| Android 9 及以上 · ARM64 | Android-arm64.apk | 安卓直装测试包。点小地图查看全校，点背包格使用道具，点视角按钮切换第一或第三人称。 |
 
-## 操作
+### 电脑操作
 
-- **电脑**：WASD 移动，Shift 奔跑，E 开关门或长按维修，1–4 使用物品，P 切换视角，Tab 查看地图，Esc 暂停。
-- **手机**：点背包格使用物品，点小地图查看全校地图，点视角按钮切换第一或第三人称。
+| 移动 | 奔跑 | 开关门 / 长按维修 | 右键拖动 | 切换视角 | 物品 | 地图 | 暂停 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| WASD | Shift | E | 转动镜头 | P | 1–4 | Tab | Esc |
 
-[版本页面与文件校验](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/tag/v0.9.57)
-
-本仓库只用于发布游戏成品，不含游戏源码。请使用上方下载链接，不要使用 Code → Download ZIP。
+主菜单和暂停菜单都能切换语言。本仓库仅提供游戏成品和下载说明，不含游戏源代码。请在下载页选择 ZIP 或 APK，不要点 Code → Download ZIP。
