@@ -6,7 +6,7 @@
 
 # 青岚大学·长夜复电　v0.9.65
 
-**含观察者版　·　観戦モード搭載　·　Spectator Edition**
+**27 人含观察者版　·　27人版（観戦モード搭載）　·　27-character Spectator Edition**
 
 <a name="download"></a>
 
@@ -14,8 +14,8 @@
 
 | 平台 · 対応機種 · Platform | 下载 · ダウンロード · Download | Size |
 |:---|:---|---:|
-| Windows x64 | [**Windows · 7Z**](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.65/Qinglan-Nightfall-v0.9.65-Observer-Windows-x64.7z)　完整游戏 / ゲーム本体 / Full game | 0.92 GiB |
-| Android 9+ · ARM64 | [**Android · ZIP**](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.65/Qinglan-Nightfall-v0.9.65-Observer-Android-arm64-APK.zip)　解压取得 APK / 要解凍 / Extract the APK | 1.66 GiB |
+| Windows x64 | [**Windows · 7Z**](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.65/Qinglan-Nightfall-v0.9.65-Observer-Windows-x64.7z)　完整游戏 / ゲーム本体 / Full game | 0.99 GiB |
+| Android 9+ · ARM64 | [**Android · ZIP**](https://github.com/1449256968-dev/Qinglan-Nightfall/releases/download/v0.9.65/Qinglan-Nightfall-v0.9.65-Observer-Android-arm64-APK.zip)　解压取得 APK / 要解凍 / Extract the APK | 1.73 GiB |
 
 > **先解压，再运行或安装。** 不要下载自动生成的 Source code。  
 > **まず解凍してください。** 自動生成の Source code はゲーム本体ではありません。  
@@ -31,12 +31,19 @@
 
 校园停电后，和其他幸存者修好 6 台发电机，等撤离点开启后在圈内累计坚守 30 秒。也可以在观察模式下跟随、切换或接管角色。
 
+**27 人更新 · 两位新角色在哪里？** 在「选择人类」第一页末尾点 **71 号主唱**，或翻到第二页点 **72 号西部骑手**，确认后开始主控。保留原有 25 位角色。若你已经下载过只含 25 位角色的 v0.9.65，请重新下载对应压缩包；版本号和下载地址没有变，文件已更新。
+
+- **主唱**从艺术楼出发。人类、普通感染者和母体各有 9 段上身动作。修正了腋下衣边的尖缝、手腕扫进裙摆、游荡时指尖贴腿及腰链跟随问题。
+- **西部骑手**是穿西部装的 Cosplay 社员，从社团教室 101 出发。造型室有 42 段专属动作（人类、感染各 21 段）。试试对比感染前的招手和感染后的回忆动作。两人均可看感染过渡和四向画册，脚步分别使用高跟鞋和靴子声。
+- **移动修复**：主控人类顶住桌沿、树干等障碍时，不再因为几乎原地的侧滑持续扣整段冲刺体力。能沿障碍跑动时仍正常消耗。
+
 **这次可以站着反抗，也可能被整个抱离地面。** 主菜单选乔栗的丧尸形态，再开双人感染演示，看她起跳挂咬；切换到岑星遥，可以对比强体抱咬。把「个性化感染」关掉，同一对角色就能演示常规抓取。
 
 **安装与操作**
 
 - **Windows**：用 7-Zip 等工具把 7Z 全部解压到新文件夹，打开 `含观察者版`，运行 `青岚大学·长夜复电.exe`。不要单独移动 EXE，也不要把新版覆盖解压到旧版目录。
 - **Android 9+ · ARM64**：解压 ZIP 后安装其中的 `青岚大学·长夜复电-含观察者版.apk`（测试签名）。与 v0.9.62 含观察者版同包名、同签名，可先尝试直接更新，不要先卸载。v0.9.59 无观察者版是另一个应用，不能假定设置会自动迁移。
+- **同版本更新**：新版仍为 0.9.65，Android 包名、版本代码和签名与先前的 25 人版相同。请以第二页是否有西部骑手或下方文件哈希来识别，不要只看版本号。
 - **电脑**：WASD 移动，Shift 切换奔跑，E 开关门或长按维修，右键拖动转镜，P 切视角，1–4 使用物品，Tab 地图，空格暂停，Esc 菜单。
 - **手机**：摇杆移动，点按奔跑，拖动转镜，双指缩放；点小地图看全校，点背包格使用物品，点视角按钮切换第一 / 第三人称。
 - **内容提示**：含虚构感染、追逐、啃咬及可选无衣外观。主菜单和对局菜单均可切换简体中文、日语、英语。
@@ -75,7 +82,7 @@
 
 - 「选择人类」和「指定初始母体」新增资料卡。可查看性格、AI 救援意愿、体质和全力跑时长；适用时标出救援强化、自带解毒剂或站立抵抗。仅感染角色另行标明。
 - 救援意愿来自 AI 实际使用的基础值。热心、主动、稳健、谨慎、自保这五档不是营救成功率；距离、恐慌和危险仍能改变决定。
-- 人类选择从逐个左右切换改为名单。23 张人类卡、24 张初始母体卡可分别设人数，同一个角色能重复出场，也能在双方出现。人类页面的母体预览不改母体人数。
+- 人类选择从逐个左右切换改为名单。25 张人类卡、26 张初始母体卡可分别设人数，同一个角色能重复出场，也能在双方出现。人类页面的母体预览不改母体人数。
 - 每张卡最低为 0。点数字直接输入，支持退格、最大值、屏幕数字键、±1 / ±10 和 Shift 加速。支持仅留主控、清空、确认或取消；开局双方各至少 1 人，合计最多 200 人。
 - 确认自选后按卡片数量开局，不随机补人。主菜单总人数增减只调整主控方该角色的副本；恢复默认或切预设可回到自动配人。
 - 新增入门 12 人 / 1 母体、标准 25 / 2、高压 8 / 2。显示阵容压力与缺少救援同伴等提示，切预设会清除自选母体。
@@ -184,10 +191,10 @@
 
 #### 14　验证范围与已知问题
 
-- 联调按 23 种人类和 25 种丧尸预览分别测试开关两档，96 次的跟随、转化与放开均通过。575 种攻守组合在开启时分为 23 组乔栗、54 组抱举、498 组常规；关闭时全部回到常规。
+- 联调对 25 种人类和 27 种感染形态分别测试开关两档，104 次演示都能跟随目标、完成转化并解除控制。675 种攻守组合中，开启时为 25 组乔栗挂咬、56 组抱举、594 组常规；关闭时 675 组均为常规。
 - 72 组动作对照中，「前臂下垂但掌心明显向前」的计数从 112 手帧降到 0；此前 5 段演示的同条件复测从 19 降到 0。这是对选定姿势的检查，不是全游戏零穿插的保证。
 - 极近距离仍可能看到衣物、手指或发束重叠。抱举接触初期的复查记录到 8 处短暂裤腿或鞋部相交。欢迎附上双方角色、形态、开关、平台、画质和发生阶段反馈。
-- Windows 成品已启动并复查桌面及模拟触控布局。APK 通过签名、完整性、对齐和资源加载检查，双端 415 个流式资源逐个相同。未在安卓实体手机上试玩，模拟触控不等于手机实测。
+- Windows 成品复测了桌面布局、模拟触控和 6 组对局。50 人与 200 人两组为限时压力测试，不代表整局性能。Android 安装包已核对签名、完整性、对齐和资源读取，双端 433 个流式文件逐一一致。尚未在安卓实体手机上试玩。
 
 [回到下载](#download)　·　[简体中文](#zh-cn)　·　[日本語](#ja)　·　[English](#en)
 
@@ -199,12 +206,19 @@
 
 停電したキャンパスで仲間と発電機6台を修理し、脱出地点が開いたらエリア内で累計30秒耐えましょう。観戦モードでは人物の追跡、切り替え、操作ができます。
 
+**27人版の新キャラクター**　人間の選択画面で、1ページ目の最後にいる **71番のボーカル** か、2ページ目の **72番の西部の騎手** を選び、決定してから操作モードを開始してください。従来の25人も残っています。25人版の v0.9.65 を入手済みの場合は、同じリンクから再ダウンロードしてください。バージョン番号は同じですが、ファイルは更新されています。
+
+- **ボーカル**の開始地点は芸術棟。人間、通常の感染者、母体にそれぞれ9種類の上半身モーションがあります。脇の衣装のすき間、腕がスカートにめり込む動き、徘徊中に指先が脚に当たる箇所、腰のチェーンの追従を調整しました。
+- **西部の騎手**は西部劇の衣装を着たコスプレ部員で、部室101からスタートします。スタジオには感染前後で各21本、計42本の専用モーションがあります。感染前の手振りと、感染後にその仕草を思い出す動きを比べてみてください。2人とも感染の過程と四方向の立ち絵を確認できます。足音はそれぞれヒールとブーツです。
+- **移動の修正**：人間を操作中、机や木に突き当たり、わずかに横滑りするだけでダッシュ分の体力が減り続ける問題を修正しました。障害物に沿って走れる場合の消費量は従来どおりです。
+
 **立ったまま抵抗するか、地面から抱え上げられるか。** まずメインメニューで乔栗の感染後の姿を選び、2人の感染デモで飛びつきを見てください。岑星遥なら抱え上げも確認できます。「固有感染」をオフにすると、同じ組み合わせで通常のつかみと比較できます。
 
 **インストールと操作**
 
 - **Windows**：7-Zipなどで7Z全体を新しいフォルダーに解凍し、`含观察者版` 内の `青岚大学·长夜复电.exe` を起動してください。EXEだけを移動したり、旧版に上書きしたりしないでください。
 - **Android 9以降・ARM64**：ZIPを解凍し、中の `青岚大学·长夜复电-含观察者版.apk`（テスト署名）をインストールします。v0.9.62の観戦版とパッケージ名・署名が同じなので、先にアンインストールせず更新を試してください。v0.9.59の観戦なし版は別アプリのため設定の自動移行は保証されません。
+- **同じバージョンからの更新**：Androidのパッケージ名、バージョンコード、署名は25人版と同じです。選択画面の2ページ目の騎手、または下記のファイルハッシュで確認してください。
 - **PC**：WASDで移動、Shiftで走行切り替え、Eでドア開閉・長押しで修理、右ドラッグで視点操作、Pで視点切り替え、1～4でアイテム使用、Tabで地図、スペースで一時停止、Escでメニュー。
 - **スマホ**：スティックで移動、タップで走行、ドラッグで視点操作、ピンチでズーム。ミニマップで全体地図を開き、持ち物の枠をタップして使用。視点ボタンで一人称と三人称を切り替えられます。
 - **内容について**：架空の感染、追跡、噛みつきの描写と、衣服なしの外見を選べる設定があります。メインメニューと試合中のメニューで簡体字中国語、日本語、英語を切り替えられます。
@@ -243,7 +257,7 @@
 
 - 人間選択と初期母体の指定に情報カードを追加しました。性格、AIの救援意欲、体質、全力疾走の持続時間を表示し、救援強化、解毒剤所持、立ち抵抗、感染形態専用も区別します。
 - 救援意欲はAIの基礎値です。献身的、積極的、堅実、慎重、自己防衛の5段階は成功率ではなく、距離や恐怖、危険によって判断は変わります。
-- 人間の選択を左右送りから一覧に変更。人間23枚と初期母体24枚のカードで人数を別々に指定できます。同じ人物を複数、または両陣営に入れられます。人間側の母体プレビューでは人数は変わりません。
+- 人間の選択を左右送りから一覧に変更。人間25枚と初期母体26枚のカードで人数を別々に指定できます。同じ人物を複数、または両陣営に入れられます。人間側の母体プレビューでは人数は変わりません。
 - 各カードは0人から設定可能。数字を押して直接入力でき、削除、最大値、画面テンキー、±1・±10、Shiftにも対応します。操作キャラだけ残す、クリア、確定、取消が可能。開始時は各陣営1人以上、合計200人までです。
 - 確定後はカードの人数で開始し、ランダム補充はありません。メニューでの総人数変更は操作キャラ側の同じ人物だけに反映。初期設定かプリセットで自動編成に戻せます。
 - 入門12人・母体1、標準25人・母体2、高圧8人・母体2を追加。編成の厳しさや救助役不在を表示し、プリセットの変更で個別の母体指定を解除します。
@@ -352,10 +366,10 @@
 
 #### 14　確認範囲と既知の問題
 
-- 人間23種と感染25種をオン・オフ各1回、計96回試し、追従、感染、解放を確認しました。攻守575通りのうちオンでは乔栗23、抱え上げ54、通常498。オフではすべて通常でした。
+- 人間25種と感染後27種でオン・オフの計104回のデモを確認し、すべてで追従・感染・解放が完了しました。攻守675通りのうち、オンでは乔栗の飛びつき25、抱え上げ56、通常594。オフでは全675通りが通常でした。
 - 72組の動作比較で、前腕を下ろしているのに手のひらが強く前を向くフレームは片手単位で112から0に、以前のデモ5本の再試験では19から0になりました。特定の姿勢での確認であり、全場面のめり込み解消を保証するものではありません。
 - 近距離では衣服、指、髪が重なって見える場合があります。抱え上げ開始時の検査でズボンや靴が一瞬重なる記録が8件ありました。報告には両者の名前と姿、設定、機種、画質、発生場面を添えてください。
-- Windows配布版を起動し、通常表示と模擬タッチ表示を確認。APKは署名、整合性、アラインメント、リソース読み込みを検証し、両機種のストリーミング用ファイル415件が一致しました。Android実機でのプレイ確認は未実施です。
+- Windows配布版で通常画面、模擬タッチ画面、6種類の対戦を確認しました。50人と200人のテストは時間を区切った負荷試験です。APKは署名、整合性、アラインメント、リソースの読み込みを確認し、両機種のストリーミングファイル433件が一致しました。Android実機での動作は未確認です。
 
 [ダウンロードに戻る](#download)　·　[简体中文](#zh-cn)　·　[日本語](#ja)　·　[English](#en)
 
@@ -367,12 +381,19 @@
 
 A blackout has hit Qinglan University. Work together to repair six generators, then hold an open evacuation zone for a total of 30 seconds. Spectators can follow, switch between or take control of characters.
 
+**27-character update: where to find the newcomers.** In the human picker, select **#71 Vocalist** at the end of page 1 or **#72 Western rider** on page 2. Confirm, then start player mode. All 25 previous characters are still available. If you downloaded the 25-character build of v0.9.65, download the archive again. The version and links have not changed, but the files have.
+
+- The **Vocalist** starts in the Arts Building. She has nine upper-body motions each as a human, a regular infected character and an Alpha. This update fixes gaps at the armholes, wrists clipping through the skirt, fingertips brushing the leg while roaming and the movement of the waist chain.
+- The **Western rider** is a Cosplay Club student who starts in clubroom 101. The Studio has 42 dedicated clips, 21 for each form. Compare her wave with its echo after infection. Both newcomers have infection transitions and portraits from four angles. Listen for heels on the Vocalist and boots on the rider.
+- **Movement fix:** When a human player runs into a desk or tree, a tiny sideways drift no longer drains stamina as if they were sprinting. Running along an obstacle still costs stamina as usual.
+
 **Fight back on your feet or get lifted off the ground.** Preview infected Qiao Li and start the two-character demo to see her leap. Switch to Cen Xingyao for the power lift. Turn off Special attacks to compare each pair with its standard grab.
 
 **Installation and controls**
 
 - **Windows:** Extract the entire 7Z into a new folder with 7-Zip or a compatible tool. Open `含观察者版` and run `青岚大学·长夜复电.exe`. Keep the EXE with its files. Do not extract over a previous version.
 - **Android 9+ · ARM64:** Unzip and install the test-signed `青岚大学·长夜复电-含观察者版.apk`. The package ID and signing certificate match the v0.9.62 Spectator Edition. Try updating in place before considering an uninstall. The v0.9.59 non-spectator build is a different app; do not assume settings will migrate.
+- **Updating from the earlier v0.9.65:** The Android package ID, version code and signing certificate are unchanged. Check for the rider on page 2 or compare the file hashes below instead of relying on the version number.
 - **PC:** WASD to move, Shift to toggle running, E to operate doors or hold to repair, right-drag to turn, P to change view, 1–4 for items, Tab for the map, Space to pause and Esc for the menu.
 - **Mobile:** Move with the stick, tap to run, drag to turn and pinch to zoom. Tap the minimap for the campus map, tap an inventory slot to use it and use the view button for first or third person.
 - **Content note:** Fictional infection, pursuit and biting, with optional nudity. Switch between Simplified Chinese, Japanese and English in either menu.
@@ -411,7 +432,7 @@ A blackout has hit Qinglan University. Work together to repair six generators, t
 
 - Human and starting Alpha selection now show temperament, AI willingness to help, build and sprint duration. Where applicable, cards note improved rescue, a starting antidote or standing resistance. Infected-only roles are marked separately.
 - The five temperament bands use the AI’s actual base willingness to help. The score is **not** a rescue success rate. Distance, panic and danger still matter.
-- Human selection is now a roster instead of a carousel. Set counts separately on 23 human and 24 starting Alpha cards. Duplicate a character, even across both sides. Previewing an Alpha from the human list does not change the count.
+- Human selection is now a roster instead of a carousel. Set counts separately on 25 human and 26 starting Alpha cards. Duplicate a character, even across both sides. Previewing an Alpha from the human list does not change the count.
 - Set any card to zero. Tap its number for direct input, backspace, maximum, on-screen keypad, ±1 or ±10; Shift speeds up edits. Keep just the controlled character, clear, confirm or cancel. Start with at least one on each side and up to 200 in total.
 - Confirmed rosters launch as entered without random fill. The main headcount control adjusts copies of your controlled character on their side only. Reset or choose a preset to return to automatic selection.
 - New presets: Intro 12 players / 1 Alpha, Standard 25 / 2 and High Pressure 8 / 2. The menu flags difficult compositions and a lack of rescuers. Switching presets clears manual Alpha assignments.
@@ -520,10 +541,10 @@ A blackout has hit Qinglan University. Work together to repair six generators, t
 
 #### 14　What was tested and what remains
 
-- Tested 23 human and 25 infected previews with both settings. All 96 followed the right character, converted and released. Of 575 attacker–target combinations with the option on, 23 used Qiao Li’s leap, 54 used a lift and 498 were standard. All 575 were standard with it off.
+- Tested all 25 human and 27 infected previews with the option both on and off. All 104 demos followed the intended character through conversion and release. Of 675 attacker–target combinations with the option on, 25 used Qiao Li’s leap, 56 used a lift and 594 used a standard grab. With it off, all 675 used the standard grab.
 - In 72 motion comparisons, frames with a lowered forearm but a strongly forward-facing palm fell from 112 to 0, counted per hand. Replaying five earlier demos reduced the same count from 19 to 0. This measures the sampled poses, not every possible interaction.
 - Fabric, fingers or hair may still overlap at close range. Checks found eight brief trouser or shoe intersections at the start of lift contacts. Please include both characters, their forms, the switch setting, platform, quality level and the stage of the move when reporting issues.
-- Launched the Windows release and checked desktop and simulated touch layouts. The APK passed signature, integrity, alignment and resource-loading checks. All 415 streaming assets match across platforms. Android handset play was not tested.
+- Tested desktop and simulated touch layouts plus six match scenarios in the Windows release. The 50- and 200-player runs were time-limited stress tests, not full matches. The APK passed signature, integrity, alignment and asset-loading checks. All 433 streaming files match across platforms. Gameplay on a physical Android phone has not been tested.
 
 [Back to downloads](#download)　·　[简体中文](#zh-cn)　·　[日本語](#ja)　·　[English](#en)
 
@@ -535,16 +556,23 @@ A blackout has hit Qinglan University. Work together to repair six generators, t
 
 | 文件 · ファイル · File | Bytes | SHA-256 |
 |:---|---:|:---|
-| Windows 7Z | 987,600,328 | `c3798ec3ac684b2ab97c598bd1ee930b2f1d06ecb0c0cdd4b5d7a6ff9e6cb593` |
-| Android ZIP | 1,783,205,492 | `60287d71bd7cb3b7a56c08c848097f8372fb83d2782977b944ce30fa6849a4bd` |
-| APK · 解压后 / 解凍後 / Extracted | 2,352,791,976 | `0be40b9fad0d029da75b183e4c8a1fecb937ddbf2568f2925b1ad54e435348fa` |
+| Windows 7Z | 1,067,393,928 | `6ba4aaf1c81e95b9ec11aaba924b11d408a7c567a4cfa5602f737e2117c38c8a` |
+| Android ZIP | 1,855,418,160 | `64ab1559dfde07a66a50a62acb958ed22ec2e02885c9243e54cd11b7c9c9c9ac` |
+| APK · 解压后 / 解凍後 / Extracted | 2,448,636,596 | `04ec69477f4498e9d8bebe4a47dccc83eb27491bcc74bd41d052cd8b5d891677` |
 
 v0.9.62 → v0.9.65 · 包内文件 / パッケージ内のファイル / Packaged files
 
 | 平台 / OS | 新增 / 追加 / Added | 修改 / 変更 / Changed | 未变 / 同一 / Identical | 移除 / 削除 / Removed |
 |:---|---:|---:|---:|---:|
-| Windows | 1 | 4 | 570 | 0 |
-| APK | 1 | 18 | 801 | 0 |
+| Windows | 19 | 4 | 570 | 0 |
+| APK | 19 | 18 | 801 | 0 |
+
+v0.9.65（25 人 → 27 人） · 本次替换 / 差し替え分 / This refresh only
+
+| 平台 / OS | 新增 / 追加 / Added | 修改 / 変更 / Changed | 未变 / 同一 / Identical | 移除 / 削除 / Removed |
+|:---|---:|---:|---:|---:|
+| Windows | 18 | 3 | 572 | 0 |
+| APK | 18 | 8 | 812 | 0 |
 
 Windows EXE 启动器沿用，游戏逻辑和资源在配套目录中。请核对整个 7Z 的哈希。  
 Windowsの起動用EXEは共通です。ゲーム本体とデータは同梱フォルダーにあります。7Z全体のハッシュをご確認ください。  
